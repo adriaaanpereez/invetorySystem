@@ -17,5 +17,7 @@ public class Producto {
         String nombre;
         int numero;
     }
-
+    public void ConsultaStock(){
+        
+    }
 }
