@@ -14,8 +14,8 @@ public class Producto {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        System.out.println("Tijeras");
-        System.out.println("10 euros");
+        String nombre;
+        int numero;
     }
-    
+
 }
